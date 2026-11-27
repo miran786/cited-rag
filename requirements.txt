@@ -1,0 +1,7 @@
+numpy
+fastapi
+uvicorn
+pydantic>=2
+pypdf
+pytest
+httpx
